@@ -17,16 +17,51 @@ I'm interested in Python, Artificial Intelligence and AI tools. I enjoy explorin
 - 🎯 Long-term goal: become an AI Engineer
 Curious about technology. Learning by doing. Building one project at a time.
 
-🧰 Technologies & Tools I'm Learning
-I prefer keeping this list focused on the technologies I currently work with.
-Area	Technologies
-Programming	"<img src=""https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"" alt=""Python""> <img src=""https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black"" alt=""C"">"
-Web basics	"<img src=""https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"" alt=""HTML5""> <img src=""https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"" alt=""CSS3"">"
-Data handling	"<img src=""https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"" alt=""NumPy""> <img src=""https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"" alt=""Pandas"">"
-Backend	"<img src=""https://img.shields.io/badge/Flask-Basic-222222?style=flat-square&logo=flask&logoColor=white"" alt=""Flask basic"">"
-Database	"<img src=""https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"" alt=""MySQL"">"
-Testing	"<img src=""https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"" alt=""Playwright"">"
-Version control	"<img src=""https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"" alt=""Git""> <img src=""https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"" alt=""GitHub"">"
+## 🧰 Technologies & Tools I'm Learning
+
+Here are the technologies and tools I'm currently learning and working with.
+
+\<div align="center">
+
+### 💻 Programming
+
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" alt="Python"/>
+\<img src="[https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black](https://img.shields.io/badge/C-A8B9CC?style=flat-square\&logo=c\&logoColor=black)" alt="C"/>
+
+### 🌐 Web Development
+
+\<img src="[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)" alt="HTML5"/>
+\<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)" alt="CSS3"/>
+
+### 📊 Data Analysis
+
+\<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)" alt="NumPy"/>
+\<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)" alt="Pandas"/>
+
+### ⚙️ Backend Development
+
+\<img src="[https://img.shields.io/badge/Flask-Basic-222222?style=flat-square&logo=flask&logoColor=white](https://img.shields.io/badge/Flask-Basic-222222?style=flat-square\&logo=flask\&logoColor=white)" alt="Flask"/>
+
+### 🗄️ Database
+
+\<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" alt="MySQL"/>
+
+### 🧪 Testing
+
+\<img src="[https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square\&logo=playwright\&logoColor=white)" alt="Playwright"/>
+
+### 🔧 Version Control
+
+\<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" alt="Git"/> \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub"/>
+
+\</div>
+
+---
+
+## 🚀 Projects I've Built
+
+These projects represent my learning journey, where I explore different technologies and apply what I learn through practical development.
+
 🚀 Projects I've Built
 These projects are part of my learning journey. Each one has helped me practise different concepts and build hands-on experience.
 <table>
