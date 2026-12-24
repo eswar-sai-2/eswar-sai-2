@@ -12,7 +12,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eswar-sai-2)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sai-eswar-4b9806364)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ai_with_sai_1)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0B7285?style=for-the-badge&logo=firefox&logoColor=white)](https://saieswarportfolio.framer.website)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0B7285?style=for-the-badge&logo=firefox&logoColor=white)]((https://v0-saieswarprotfolio.vercel.app/))
 
 ![Profile views](https://komarev.com/ghpvc/?username=eswar-sai-2&label=Profile%20Views&color=0e9f9a&style=flat-square)
 
@@ -93,7 +93,7 @@ If you're interested in technology, Python, AI, or building projects, feel free 
   <a href="https://github.com/eswar-sai-2">GitHub</a> ·
   <a href="https://linkedin.com/in/sai-eswar-4b9806364">LinkedIn</a> ·
   <a href="https://instagram.com/ai_with_sai_1">Instagram</a> ·
-  <a href="https://saieswarportfolio.framer.website">Portfolio</a>
+  <a href="https://v0-saieswarprotfolio.vercel.app/">Portfolio</a>
 </p>
 
 <div align="center">
